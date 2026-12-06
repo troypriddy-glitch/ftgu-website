@@ -51,6 +51,7 @@
     .booking h2{text-align:center;max-width:760px;margin:0 auto 24px}
     .scheduler-card{box-sizing:border-box;width:100%;padding:8px;background:#fff;border:1px solid #E2E2E2;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,.08);overflow:hidden}
     .scheduler-card iframe{display:block;width:100%;height:1100px;border:0}
+    .scheduler-card{scroll-margin-top:8px}
     @media(max-width:900px){.scheduler-card iframe{height:calc(100vh - 34px);height:calc(100svh - 34px);min-height:420px}}
     .booking-phone{text-align:center;font-size:14px;margin:18px 20px 0}
     .booking-phone a{font-weight:600;white-space:nowrap}
@@ -130,10 +131,10 @@
         </ol>
       </div>
     </section>
-    <section class="booking" id="scheduler" aria-labelledby="booking-heading">
+    <section class="booking" aria-labelledby="booking-heading">
       <div class="container">
         <h2 id="booking-heading">Schedule Your 11-Month Warranty Inspection</h2>
-        <div class="scheduler-card">
+        <div class="scheduler-card" id="scheduler">
           <iframe src="https://app.spectora.com/home-inspectors/my-inspection-company-14688b045b/schedule?iframe=1" title="Schedule a home inspection with From The Ground Up" loading="lazy"></iframe>
         </div>
         <p class="booking-phone">Prefer to talk to someone? Call <a href="tel:+14092455683">(409) 245-5683</a>.</p>
