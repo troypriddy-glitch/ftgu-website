@@ -94,3 +94,7 @@ footer :focus-visible,.hero :focus-visible{outline-color:#D1C787}
 .ftgu-breadcrumbs a{color:#1a1a1a;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
 .ftgu-breadcrumbs [aria-current]{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:700px){.ftgu-breadcrumbs{padding:20px 24px}}
+
+/* Phone menu: Services starts closed and its arrow opens and closes only its own list. */
+.nav-all-services{display:none!important}
+@media(max-width:900px){.nav-links .nav-dropdown .dropdown-menu{display:none!important}.nav-links .nav-dropdown.open .dropdown-menu{display:block!important;visibility:visible;opacity:1;pointer-events:auto;transform:none}.nav-links .nav-dropdown.open .nav-all-services{display:flex!important;align-items:center}}
