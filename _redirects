@@ -1,4 +1,4 @@
-# Old site addresses, each sent straight to its closest current page (301).
+# Old site addresses, each sent straight to its closest current page.
 /about-us /about 301
 /about-us/ /about 301
 /contact-me /contact 301
@@ -13,19 +13,20 @@
 /bridge-city-tx-home-inspector/ /bridge-city-tx-home-inspection 301
 /groves-tx-home-inspections /groves-tx-home-inspection 301
 /groves-tx-home-inspections/ /groves-tx-home-inspection 301
-/2026/01/service-area.html /service-area 301
-/2026/01/service-area.html/ /service-area 301
-/2026/01/warranty-inspection.html /warranty-inspection 301
-/2026/01/warranty-inspection.html/ /warranty-inspection 301
 /home / 301
 /home/ / 301
-/home/index.html / 301
+/2026/01/service-area.html/ /service-area 301
+/2026/01/warranty-inspection.html/ /warranty-inspection 301
+/seeing-the-invisible-discovering-the-web-of-tiny-intruders-threatening-your-value /wdi-termite 301
+/seeing-the-invisible-discovering-the-web-of-tiny-intruders-threatening-your-value/ /wdi-termite 301
 
 # Old blog posts, archives and categories go to the FAQ page.
 /blog /faq 301
 /blog/ /faq 301
 /2026/01 /faq 301
 /2026/01/ /faq 301
+/2026/02 /faq 301
+/2026/02/ /faq 301
 /category/home-inspection-information /faq 301
 /category/home-inspection-information/ /faq 301
 /unlocking-the-secrets-of-your-home-inspection-report /faq 301
@@ -34,3 +35,75 @@
 /a-deep-dive-into-damp-the-surprising-secrecy-of-home-water-damage/ /faq 301
 /can-your-home-survive-the-next-decade /faq 301
 /can-your-home-survive-the-next-decade/ /faq 301
+/hidden-histories-what-inherited-repairs-reveal-about-your-homes-past-life /faq 301
+/hidden-histories-what-inherited-repairs-reveal-about-your-homes-past-life/ /faq 301
+/the-secret-language-of-electrical-panels-whispering-warnings-you-shouldnt-ignore /faq 301
+/the-secret-language-of-electrical-panels-whispering-warnings-you-shouldnt-ignore/ /faq 301
+
+# The Triangle page's own file keeps going to the Triangle page.
+/triangle/index.html /triangle/ 301
+
+# An earlier version of the site linked pages without a leading slash, so Google
+# found current pages under old folders (like /home/about.html). Each goes to the real page.
+/*/index.html / 301
+/*/about.html /about 301
+/*/anahuac-tx-home-inspection.html /anahuac-tx-home-inspection 301
+/*/batson-tx-home-inspection.html /batson-tx-home-inspection 301
+/*/beaumont-tx-home-inspection.html /beaumont-tx-home-inspection 301
+/*/bridge-city-tx-home-inspection.html /bridge-city-tx-home-inspection 301
+/*/buna-tx-home-inspection.html /buna-tx-home-inspection 301
+/*/buyers-inspection.html /buyers-inspection 301
+/*/china-tx-home-inspection.html /china-tx-home-inspection 301
+/*/colmesneil-tx-home-inspection.html /colmesneil-tx-home-inspection 301
+/*/commercial-inspection.html /commercial-inspection 301
+/*/contact.html /contact 301
+/*/crystal-beach-tx-home-inspection.html /crystal-beach-tx-home-inspection 301
+/*/dayton-tx-home-inspection.html /dayton-tx-home-inspection 301
+/*/deweyville-tx-home-inspection.html /deweyville-tx-home-inspection 301
+/*/evadale-tx-home-inspection.html /evadale-tx-home-inspection 301
+/*/faq.html /faq 301
+/*/foundation-evaluation.html /foundation-evaluation 301
+/*/gilchrist-tx-home-inspection.html /gilchrist-tx-home-inspection 301
+/*/groves-tx-home-inspection.html /groves-tx-home-inspection 301
+/*/hamshire-tx-home-inspection.html /hamshire-tx-home-inspection 301
+/*/high-island-tx-home-inspection.html /high-island-tx-home-inspection 301
+/*/jasper-tx-home-inspection.html /jasper-tx-home-inspection 301
+/*/kirbyville-tx-home-inspection.html /kirbyville-tx-home-inspection 301
+/*/kountze-tx-home-inspection.html /kountze-tx-home-inspection 301
+/*/liberty-tx-home-inspection.html /liberty-tx-home-inspection 301
+/*/lumberton-tx-home-inspection.html /lumberton-tx-home-inspection 301
+/*/mauriceville-tx-home-inspection.html /mauriceville-tx-home-inspection 301
+/*/mont-belvieu-tx-home-inspection.html /mont-belvieu-tx-home-inspection 301
+/*/nederland-tx-home-inspection.html /nederland-tx-home-inspection 301
+/*/new-construction-inspection.html /new-construction-inspection 301
+/*/newton-tx-home-inspection.html /newton-tx-home-inspection 301
+/*/nome-tx-home-inspection.html /nome-tx-home-inspection 301
+/*/orange-tx-home-inspection.html /orange-tx-home-inspection 301
+/*/pinehurst-tx-home-inspection.html /pinehurst-tx-home-inspection 301
+/*/pool-spa-inspection.html /pool-spa-inspection 301
+/*/port-arthur-tx-home-inspection.html /port-arthur-tx-home-inspection 301
+/*/port-bolivar-tx-home-inspection.html /port-bolivar-tx-home-inspection 301
+/*/port-neches-tx-home-inspection.html /port-neches-tx-home-inspection 301
+/*/reviews.html /reviews 301
+/*/rose-city-tx-home-inspection.html /rose-city-tx-home-inspection 301
+/*/saratoga-tx-home-inspection.html /saratoga-tx-home-inspection 301
+/*/sellers-inspection.html /sellers-inspection 301
+/*/service-area.html /service-area 301
+/*/services.html /services 301
+/*/sewer-scope-inspection.html /sewer-scope-inspection 301
+/*/silsbee-tx-home-inspection.html /silsbee-tx-home-inspection 301
+/*/sour-lake-tx-home-inspection.html /sour-lake-tx-home-inspection 301
+/*/spurger-tx-home-inspection.html /spurger-tx-home-inspection 301
+/*/stowell-tx-home-inspection.html /stowell-tx-home-inspection 301
+/*/vidor-tx-home-inspection.html /vidor-tx-home-inspection 301
+/*/village-mills-tx-home-inspection.html /village-mills-tx-home-inspection 301
+/*/votaw-tx-home-inspection.html /votaw-tx-home-inspection 301
+/*/warranty.html /warranty 301
+/*/warranty-inspection.html /warranty-inspection 301
+/*/warren-tx-home-inspection.html /warren-tx-home-inspection 301
+/*/water-testing.html /water-testing 301
+/*/wdi-termite.html /wdi-termite 301
+/*/well-septic-inspection.html /well-septic-inspection 301
+/*/west-orange-tx-home-inspection.html /west-orange-tx-home-inspection 301
+/*/winnie-tx-home-inspection.html /winnie-tx-home-inspection 301
+/*/woodville-tx-home-inspection.html /woodville-tx-home-inspection 301
