@@ -497,6 +497,8 @@
       text-align:center; transition:all 0.2s;
     }
     .area-city:hover { background:var(--green); color:white; border-color:var(--green); transform:translateY(-2px); }
+    a.area-city { display:block; text-decoration:none; }
+    a.area-city:focus-visible { outline:2px solid #294b55; outline-offset:2px; }
     .area-map {
       background:var(--light-blue); border-radius:16px; height:380px;
       display:flex; align-items:center; justify-content:center;
