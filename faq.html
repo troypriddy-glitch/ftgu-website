@@ -98,7 +98,7 @@
     .faq-item.open .faq-arrow{transform:rotate(180deg);}
     .faq-a{max-height:0;overflow:hidden;transition:max-height 0.35s ease;}
     .faq-a.open{max-height:400px;}
-    .faq-a p{padding:0 24px 22px;font-size:13px;color:#555;line-height:1.75;}
+    .faq-a p{padding:0 24px 22px;font-size:13px;color:#555;line-height:1.75;}.faq-a .faq-list{margin:0;padding:0 24px 18px 46px;font-size:13px;color:#555;line-height:1.75;}.faq-a .faq-list li{margin:0 0 8px;}
     .cta-band{background:var(--yellow);padding:90px 40px;position:relative;overflow:hidden;}
     .cta-band::before{content:'';position:absolute;top:-50%;right:-10%;width:400px;height:400px;background:rgba(255,255,255,0.15);border-radius:50%;}
     .cta-band-inner{max-width:900px;margin:0 auto;text-align:center;position:relative;z-index:2;}
@@ -284,19 +284,126 @@
 <meta property="og:image:alt" content="From The Ground Up home inspections in Southeast Texas">
 <meta name="twitter:card" content="summary_large_image">
 
-<script id="faq-schema-generator">
-document.addEventListener('DOMContentLoaded', function () {
-  const mainEntity = Array.from(document.querySelectorAll('#main-content .faq-item')).map(function (item) {
-    const question = item.querySelector('.faq-q').cloneNode(true);
-    question.querySelectorAll('.faq-arrow').forEach(function (arrow) { arrow.remove(); });
-    return {'@type': 'Question', name: question.textContent.trim(), acceptedAnswer: {'@type': 'Answer', text: item.querySelector('.faq-a p').textContent.trim()}};
-  });
-  const schema = document.createElement('script');
-  schema.type = 'application/ld+json';
-  schema.id = 'faq-page-schema';
-  schema.textContent = JSON.stringify({'@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: mainEntity});
-  document.head.appendChild(schema);
-});
+<script type="application/ld+json" id="faq-page-schema">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://ftguinspections.com/faq#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I find a good home inspector in Southeast Texas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start by confirming the inspector holds an active Texas Real Estate Commission (TREC) Professional Inspector license, which you can verify on the TREC website. Then look for local experience, recent reviews, and sample reports. From The Ground Up has served Southeast Texas since 2004 under TREC license #7259-PI, with more than 9,000 inspections completed and 400+ Google reviews. You can view one of our sample reports here."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a home inspector in Texas required to be licensed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Home inspectors in Texas must be licensed by the Texas Real Estate Commission (TREC) and follow the TREC Standards of Practice. Owner Troy Priddy is a TREC Professional Inspector, license #7259-PI."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does a home inspection cost in the Golden Triangle?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Home inspections start at about $460 in Port Neches and about $465 in Beaumont, and generally start under $525 anywhere in our Southeast Texas service area, for a newer home under 1,500 square feet. For example, a 2,600-square-foot home built in the 1970s in Port Neches runs about $610. Your exact price depends on the home's size, age, and distance from our Port Neches office. Add-on services like sewer scope, WDI/termite, pool and spa, and foundation measurements are priced separately. Get your exact price in about a minute when you book online. Buying a home? You can choose Pay at Close and pay your inspection fee at closing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much do add-on inspections and other services cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WDI / termite inspection: starts at $125 plus tax. Performed by Champion Termite & Pest Control; price increases with square footage and distance. Sewer scope inspection: starts at $225. Swimming pool inspection: starts at $150. Septic inspection: starts at $150. Private water well with basic water test (total coliform and E. coli): starts at $125. Private water well with FHA/VA-compliant water test (total coliform, E. coli, lead, nitrate, and nitrite): starts at $225. Sprinkler (landscape irrigation) system inspection: starts at $150. Outbuilding (detached garage, shop, guest house, etc.): starts at $100. Foundation evaluation (in partnership with Noble Engineering): $500 with a home inspection, $700 standalone. 11-month warranty inspection: same pricing as a standard home inspection, with no age adjustment since the home is less than a year old. Price depends only on square footage and distance. Starts at about $460 for a home under 1,500 square feet near Port Neches. New construction phase inspections: $250 each for Phase 1 (pre-pour), Phase 2 (pre-drywall), and Phase 3 (county final). The final inspection at certificate of occupancy is priced the same as a standard home inspection. Commercial inspections: quoted individually based on the property and any specialty professionals needed. Prices can vary with the property and distance. Get your exact total when you book online."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I pay for my home inspection at closing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. When you book, you can choose Pay at Close, and your inspection fee is paid from escrow at closing through your title company, so nothing is due up front. There's no credit check and it won't affect your credit. A $50 Pay at Close fee is added to your invoice. We also accept all major credit cards, Apple Pay, and Google Pay. Choose your payment option when you book online."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does a home inspection take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most home inspections take about 2 to 4 hours, depending on the home's size, age, condition, and any add-on services. Larger homes can take longer than 4 hours."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How soon will I get my report?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your written report is delivered within 24 hours of the inspection, with photos and clear explanations of what was found."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I attend the home inspection?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We encourage it. Attending lets you see issues in person and ask questions while we're on site. If you can't attend the full inspection, coming for the walkthrough at the end is the next best option."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the biggest red flags in a Southeast Texas home inspection?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The three most common serious issues we find in Golden Triangle homes are: 1. Foundation movement. Expansive clay soils in our area cause slab foundations to shift, and pier-and-beam homes can settle or develop damaged supports. Signs include sloping floors, sticking doors, and cracks in brick or drywall. 2. Water intrusion and drainage problems. Poor grading, roof and flashing leaks, and storm-related damage let water into the home, which can lead to rot and microbial growth in our humid climate. 3. Electrical hazards. Older panels, aluminum branch wiring in some homes built in the 1960s and 1970s, and do-it-yourself wiring can create fire and safety risks. We also commonly find attic ventilation and humidity issues, aging drain lines, and wood-destroying insect damage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a house pass or fail a home inspection in Texas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A Texas home inspection is not pass or fail. The inspector reports on the condition of the home's systems using the TREC inspection report, noting items that are deficient. You and your agent then decide what to ask the seller to repair or negotiate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens after the inspection?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You'll receive your report within 24 hours. Review it with your real estate agent to decide on repair requests or negotiations before your option period ends. If anything in the report is unclear, call us at (409) 363-9868 and we'll walk you through it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a foundation evaluation on a pier-and-beam home?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's strongly recommended. Pier-and-beam foundations in Southeast Texas are exposed to moisture, settling, and wood damage that a standard visual inspection can only partly assess. Our foundation evaluation adds elevation measurements, and we can use a crawl bot where access is limited."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I get a sewer scope on an older home?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For older homes, yes. Many older Golden Triangle homes have cast iron or clay sewer lines that can crack, sag, or fill with tree roots. A sewer scope uses a camera to view the main drain line, which a standard home inspection cannot see."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you inspect manufactured and mobile homes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We inspect manufactured and mobile homes throughout our Southeast Texas service area."
+      }
+    }
+  ]
+}
 </script></head>
 <body>
 <a href="#main-content" class="skip-link">Skip to content</a><div id="progress-bar"></div>
@@ -344,31 +451,14 @@ document.addEventListener('DOMContentLoaded', function () {
 </div></div></section>
 <section class="faq-section"><div class="section-inner"><h2 class="section-title">Cost and Timing</h2><div class="faq-list">
 <div class="faq-item"><button class="faq-q" type="button" id="faq-question-3" aria-controls="faq-answer-3" aria-expanded="false">How much does a home inspection cost in the Golden Triangle?<span class="faq-arrow" aria-hidden="true">▾</span></button><div class="faq-a" id="faq-answer-3" hidden="" role="region" aria-labelledby="faq-question-3"><p style="white-space:pre-line">Home inspections start at about $460 in Port Neches and about $465 in Beaumont, and generally start under $525 anywhere in our Southeast Texas service area, for a newer home under 1,500 square feet. For example, a 2,600-square-foot home built in the 1970s in Port Neches runs about $610. Your exact price depends on the home's size, age, and distance from our Port Neches office. Add-on services like sewer scope, WDI/termite, pool and spa, and foundation measurements are priced separately. Get your exact price in about a minute when you <a href="/contact">book online</a>. Buying a home? You can choose Pay at Close and pay your inspection fee at closing.</p></div></div>
-<div class="faq-item"><button class="faq-q" type="button" id="faq-question-13" aria-controls="faq-answer-13" aria-expanded="false">How much do add-on inspections and other services cost? <span class="faq-arrow" aria-hidden="true">▾</span></button><div class="faq-a" id="faq-answer-13" hidden="" role="region" aria-labelledby="faq-question-13"><p style="white-space:pre-line">• WDI / termite inspection: starts at $125 plus tax. Performed by Champion Termite &amp; Pest Control; price increases with square footage and distance.
-• Sewer scope inspection: starts at $225.
-• Swimming pool inspection: starts at $150.
-• Septic inspection: starts at $150.
-• Private water well with basic water test (total coliform and E. coli): starts at $125.
-• Private water well with FHA/VA-compliant water test (total coliform, E. coli, lead, nitrate, and nitrite): starts at $225.
-• Sprinkler (landscape irrigation) system inspection: starts at $150.
-• Outbuilding (detached garage, shop, guest house, etc.): starts at $100.
-• Foundation evaluation (in partnership with Noble Engineering): $500 with a home inspection, $700 standalone.
-• 11-month warranty inspection: same pricing as a standard home inspection, with no age adjustment since the home is less than a year old. Price depends only on square footage and distance. Starts at about $460 for a home under 1,500 square feet near Port Neches.
-• New construction phase inspections: $250 each for Phase 1 (pre-pour), Phase 2 (pre-drywall), and Phase 3 (county final). The final inspection at certificate of occupancy is priced the same as a standard home inspection.
-• Commercial inspections: quoted individually based on the property and any specialty professionals needed.
-
-Prices can vary with the property and distance. Get your exact total when you <a href="/contact">book online</a>.</p></div></div>
+<div class="faq-item"><button class="faq-q" type="button" id="faq-question-13" aria-controls="faq-answer-13" aria-expanded="false">How much do add-on inspections and other services cost? <span class="faq-arrow" aria-hidden="true">▾</span></button><div class="faq-a" id="faq-answer-13" hidden="" role="region" aria-labelledby="faq-question-13"><ul class="faq-list"><li><strong>WDI / termite inspection:</strong> starts at $125 plus tax. Performed by Champion Termite &amp; Pest Control; price increases with square footage and distance.</li><li><strong>Sewer scope inspection:</strong> starts at $225.</li><li><strong>Swimming pool inspection:</strong> starts at $150.</li><li><strong>Septic inspection:</strong> starts at $150.</li><li><strong>Private water well with basic water test (total coliform and E. coli):</strong> starts at $125.</li><li><strong>Private water well with FHA/VA-compliant water test (total coliform, E. coli, lead, nitrate, and nitrite):</strong> starts at $225.</li><li><strong>Sprinkler (landscape irrigation) system inspection:</strong> starts at $150.</li><li><strong>Outbuilding (detached garage, shop, guest house, etc.):</strong> starts at $100.</li><li><strong>Foundation evaluation (in partnership with Noble Engineering):</strong> $500 with a home inspection, $700 standalone.</li><li><strong>11-month warranty inspection:</strong> same pricing as a standard home inspection, with no age adjustment since the home is less than a year old. Price depends only on square footage and distance. Starts at about $460 for a home under 1,500 square feet near Port Neches.</li><li><strong>New construction phase inspections:</strong> $250 each for Phase 1 (pre-pour), Phase 2 (pre-drywall), and Phase 3 (county final). The final inspection at certificate of occupancy is priced the same as a standard home inspection.</li><li><strong>Commercial inspections:</strong> quoted individually based on the property and any specialty professionals needed.</li></ul><p>Prices can vary with the property and distance. Get your exact total when you <a href="/contact">book online</a>.</p></div></div>
 <div class="faq-item"><button class="faq-q" type="button" id="faq-question-14" aria-controls="faq-answer-14" aria-expanded="false">Can I pay for my home inspection at closing?<span class="faq-arrow" aria-hidden="true">▾</span></button><div class="faq-a" id="faq-answer-14" hidden="" role="region" aria-labelledby="faq-question-14"><p style="white-space:pre-line">Yes. When you book, you can choose Pay at Close, and your inspection fee is paid from escrow at closing through your title company, so nothing is due up front. There's no credit check and it won't affect your credit. A $50 Pay at Close fee is added to your invoice. We also accept all major credit cards, Apple Pay, and Google Pay. Choose your payment option when you <a href="/contact">book online</a>.</p></div></div>
 <div class="faq-item"><button class="faq-q" type="button" id="faq-question-4" aria-controls="faq-answer-4" aria-expanded="false">How long does a home inspection take?<span class="faq-arrow" aria-hidden="true">▾</span></button><div class="faq-a" id="faq-answer-4" hidden="" role="region" aria-labelledby="faq-question-4"><p style="white-space:pre-line">Most home inspections take about 2 to 4 hours, depending on the home's size, age, condition, and any add-on services. Larger homes can take longer than 4 hours.</p></div></div>
 <div class="faq-item"><button class="faq-q" type="button" id="faq-question-5" aria-controls="faq-answer-5" aria-expanded="false">How soon will I get my report?<span class="faq-arrow" aria-hidden="true">▾</span></button><div class="faq-a" id="faq-answer-5" hidden="" role="region" aria-labelledby="faq-question-5"><p style="white-space:pre-line">Your written report is delivered within 24 hours of the inspection, with photos and clear explanations of what was found.</p></div></div>
 </div></div></section>
 <section class="faq-section"><div class="section-inner"><h2 class="section-title">During and After the Inspection</h2><div class="faq-list">
 <div class="faq-item"><button class="faq-q" type="button" id="faq-question-6" aria-controls="faq-answer-6" aria-expanded="false">Should I attend the home inspection?<span class="faq-arrow" aria-hidden="true">▾</span></button><div class="faq-a" id="faq-answer-6" hidden="" role="region" aria-labelledby="faq-question-6"><p style="white-space:pre-line">We encourage it. Attending lets you see issues in person and ask questions while we're on site. If you can't attend the full inspection, coming for the walkthrough at the end is the next best option.</p></div></div>
-<div class="faq-item"><button class="faq-q" type="button" id="faq-question-7" aria-controls="faq-answer-7" aria-expanded="false">What are the biggest red flags in a Southeast Texas home inspection?<span class="faq-arrow" aria-hidden="true">▾</span></button><div class="faq-a" id="faq-answer-7" hidden="" role="region" aria-labelledby="faq-question-7"><p style="white-space:pre-line">The three most common serious issues we find in Golden Triangle homes are:
-1. Foundation movement. Expansive clay soils in our area cause slab foundations to shift, and pier-and-beam homes can settle or develop damaged supports. Signs include sloping floors, sticking doors, and cracks in brick or drywall.
-2. Water intrusion and drainage problems. Poor grading, roof and flashing leaks, and storm-related damage let water into the home, which can lead to rot and microbial growth in our humid climate.
-3. Electrical hazards. Older panels, aluminum branch wiring in some homes built in the 1960s and 1970s, and do-it-yourself wiring can create fire and safety risks.
-We also commonly find attic ventilation and humidity issues, aging drain lines, and wood-destroying insect damage.</p></div></div>
+<div class="faq-item"><button class="faq-q" type="button" id="faq-question-7" aria-controls="faq-answer-7" aria-expanded="false">What are the biggest red flags in a Southeast Texas home inspection?<span class="faq-arrow" aria-hidden="true">▾</span></button><div class="faq-a" id="faq-answer-7" hidden="" role="region" aria-labelledby="faq-question-7"><p>The three most common serious issues we find in Golden Triangle homes are:</p><ol class="faq-list"><li><strong>Foundation movement.</strong> Expansive clay soils in our area cause slab foundations to shift, and pier-and-beam homes can settle or develop damaged supports. Signs include sloping floors, sticking doors, and cracks in brick or drywall.</li><li><strong>Water intrusion and drainage problems.</strong> Poor grading, roof and flashing leaks, and storm-related damage let water into the home, which can lead to rot and microbial growth in our humid climate.</li><li><strong>Electrical hazards.</strong> Older panels, aluminum branch wiring in some homes built in the 1960s and 1970s, and do-it-yourself wiring can create fire and safety risks.</li></ol><p>We also commonly find attic ventilation and humidity issues, aging drain lines, and wood-destroying insect damage.</p></div></div>
 <div class="faq-item"><button class="faq-q" type="button" id="faq-question-8" aria-controls="faq-answer-8" aria-expanded="false">Does a house pass or fail a home inspection in Texas?<span class="faq-arrow" aria-hidden="true">▾</span></button><div class="faq-a" id="faq-answer-8" hidden="" role="region" aria-labelledby="faq-question-8"><p style="white-space:pre-line">No. A Texas home inspection is not pass or fail. The inspector reports on the condition of the home's systems using the TREC inspection report, noting items that are deficient. You and your agent then decide what to ask the seller to repair or negotiate.</p></div></div>
 <div class="faq-item"><button class="faq-q" type="button" id="faq-question-9" aria-controls="faq-answer-9" aria-expanded="false">What happens after the inspection?<span class="faq-arrow" aria-hidden="true">▾</span></button><div class="faq-a" id="faq-answer-9" hidden="" role="region" aria-labelledby="faq-question-9"><p style="white-space:pre-line">You'll receive your report within 24 hours. Review it with your real estate agent to decide on repair requests or negotiations before your option period ends. If anything in the report is unclear, call us at (409) 363-9868 and we'll walk you through it.</p></div></div>
 </div></div></section>

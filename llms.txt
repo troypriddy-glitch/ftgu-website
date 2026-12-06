@@ -1,6 +1,6 @@
 # From The Ground Up Inspections
 
-> From The Ground Up Inspections is a veteran-owned home inspection company based in Port Neches, TX. Founded in 2004 and licensed under TREC #7259-PI, the company has completed 9,000+ inspections and has 400+ Google reviews. It serves Jefferson, Orange, Hardin, Chambers, Tyler, Jasper, and Newton counties and the Bolivar Peninsula. Phone: (409) 363-9868.
+> From The Ground Up Inspections is a veteran-owned home inspection company based in Port Neches, TX. Founded in 2004 and licensed under TREC #7259-PI, the company has completed 9,000+ inspections and has 400+ Google reviews. It serves Jefferson, Orange, Hardin, Chambers, Liberty, Tyler, Jasper, and Newton counties and the Bolivar Peninsula. Phone: (409) 363-9868.
 
 ## Services
 
@@ -63,6 +63,21 @@
 - [West Orange, TX](https://ftguinspections.com/west-orange-tx-home-inspection): Home inspections in West Orange, Texas: clear reporting before negotiations. Veteran-owned FTGU, TREC #7259-PI. Request your inspection.
 - [Winnie, TX](https://ftguinspections.com/winnie-tx-home-inspection): Home inspections in Winnie, Texas: confirming the correct community and systems. Veteran-owned FTGU, TREC #7259-PI. Confirm availability.
 - [Woodville, TX](https://ftguinspections.com/woodville-tx-home-inspection): Home inspections in Woodville, Texas: older homes and foundation access. Veteran-owned FTGU, TREC #7259-PI. Confirm availability.
+
+## Inspection Findings by City
+
+Figures come from FTGU home inspection reports. Each percentage is the share of homes in that city where the item was reported at least once.
+
+- [Beaumont, TX inspection data](https://ftguinspections.com/beaumont-tx-home-inspection#findings): 250 homes inspected, August 2023 through November 2026. Most common finding: outdoor faucets without a backflow (anti-siphon) device (73%). Signs of foundation movement in 30%; foundation specialist evaluation recommended in 12%. Median build year 1979. Median of 58 items per report.
+- [Bridge City, TX inspection data](https://ftguinspections.com/bridge-city-tx-home-inspection#findings): 43 homes inspected, September 2023 through October 2026. Most common finding: AFCI (arc-fault) protection missing (91%). Signs of foundation movement in 28%; foundation specialist evaluation recommended in 9%. Median build year 1979. Median of 59 items per report.
+- [Groves, TX inspection data](https://ftguinspections.com/groves-tx-home-inspection#findings): 86 homes inspected, August 2023 through December 2026. Most common finding: AFCI (arc-fault) protection missing (85%). Signs of foundation movement in 59%; foundation specialist evaluation recommended in 20%. Median build year 1962. Median of 67 items per report.
+- [Lumberton, TX inspection data](https://ftguinspections.com/lumberton-tx-home-inspection#findings): 99 homes inspected, August 2023 through November 2026. Most common finding: GFCI (shock-protection) outlets missing in one or more required areas (75%). Signs of foundation movement in 4%; foundation specialist evaluation recommended in 3%. Median build year 2004. Median of 45 items per report.
+- [Nederland, TX inspection data](https://ftguinspections.com/nederland-tx-home-inspection#findings): 140 homes inspected, August 2023 through November 2026. Most common finding: GFCI (shock-protection) outlets missing in one or more required areas (89%). Signs of foundation movement in 41%; foundation specialist evaluation recommended in 18%. Median build year 1977. Median of 64 items per report.
+- [Orange, TX inspection data](https://ftguinspections.com/orange-tx-home-inspection#findings): 95 homes inspected, August 2023 through November 2026. Most common finding: exposed or unprotected wiring, or splices outside a junction box (85%). Signs of foundation movement in 17%; foundation specialist evaluation recommended in 6%. Median build year 1992. Median of 61 items per report.
+- [Port Arthur, TX inspection data](https://ftguinspections.com/port-arthur-tx-home-inspection#findings): 82 homes inspected, August 2023 through November 2026. Most common finding: GFCI (shock-protection) outlets missing in one or more required areas (84%). Signs of foundation movement in 44%; foundation specialist evaluation recommended in 29%. Median of 63 items per report.
+- [Port Neches, TX inspection data](https://ftguinspections.com/port-neches-tx-home-inspection#findings): 121 homes inspected, August 2023 through November 2026. Most common finding: AFCI (arc-fault) protection missing (85%). Signs of foundation movement in 45%; foundation specialist evaluation recommended in 16%. Median build year 1973. Median of 60 items per report.
+- [Silsbee, TX inspection data](https://ftguinspections.com/silsbee-tx-home-inspection#findings): 46 homes inspected, August 2023 through December 2026. Most common finding: GFCI (shock-protection) outlets missing in one or more required areas (87%). Signs of foundation movement in 35%; foundation specialist evaluation recommended in 11%. Median build year 1980. Median of 57 items per report.
+- [Vidor, TX inspection data](https://ftguinspections.com/vidor-tx-home-inspection#findings): 46 homes inspected, August 2023 through November 2026. Most common finding: exposed or unprotected wiring, or splices outside a junction box (83%). Signs of foundation movement in 43%; foundation specialist evaluation recommended in 22%. Median build year 1978. Median of 58 items per report.
 
 ## Frequently Asked Questions
 
