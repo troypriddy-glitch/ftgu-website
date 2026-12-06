@@ -128,7 +128,6 @@
       .quick-item{border-right:none;border-bottom:1px solid rgba(255,255,255,0.07);}
       .quick-item:last-child{border-bottom:none;}
       .scheduler-section{padding:48px 16px;}
-      .scheduler-wrap iframe{height:1200px;}
       .expect-section{padding:56px 24px;}
       .expect-steps{grid-template-columns:1fr 1fr;gap:2px;}
       .expect-step:first-child{border-radius:14px 0 0 0;}
@@ -343,11 +342,11 @@
 .contact-scheduling-intro p{font-size:15px;line-height:1.65;color:#444;margin:0}
 .contact-scheduling-intro a{color:#294b55;font-weight:700;text-underline-offset:3px}
 .scheduler-section{padding:0 40px 28px;background:#fff}
-.scheduler-wrap{box-sizing:border-box;width:100%;background:#fff;border:1px solid #E2E2E2;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,0.08);padding:16px}
+.scheduler-wrap{box-sizing:border-box;width:100%;background:#fff;border:1px solid #E2E2E2;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,0.08);padding:16px;scroll-margin-top:80px}
 .booking-new-tab{font-size:13px;text-align:center;margin:12px 0 0}
 .booking-new-tab a{color:#294b55;text-underline-offset:3px}
 #main-content>.ftgu-breadcrumbs{margin:0 auto;padding:18px 40px 0;max-width:1180px}
-@media(max-width:900px){.page-content{padding-top:72px!important}.contact-scheduling-intro{padding:20px 20px 18px}.scheduler-section{padding:0 0 24px}.scheduler-wrap{padding:8px}.booking-new-tab{padding:0 16px}#main-content>.ftgu-breadcrumbs{padding:16px 20px 0}}
+@media(max-width:900px){.scheduler-wrap iframe{height:calc(100vh - 168px);height:calc(100svh - 162px - env(safe-area-inset-bottom,0px));min-height:420px}.page-content{padding-top:72px!important}.contact-scheduling-intro{padding:20px 20px 18px}.scheduler-section{padding:0 0 24px}.scheduler-wrap{padding:8px}.booking-new-tab{padding:0 16px}#main-content>.ftgu-breadcrumbs{padding:16px 20px 0}}
 </style></head>
 <body>
 
@@ -401,7 +400,7 @@
   <section class="scheduler-section" aria-label="Online inspection scheduler">
     <div class="scheduler-inner">
       <div class="scheduler-wrap" id="schedulerWrap">
-        <iframe src='https://app.spectora.com/home-inspectors/my-inspection-company-14688b045b/schedule?iframe=1' style='border:0;height:1100px;width:100%;' title="Schedule a home inspection with From The Ground Up"></iframe>
+        <iframe src='https://app.spectora.com/home-inspectors/my-inspection-company-14688b045b/schedule?iframe=1' title="Schedule a home inspection with From The Ground Up"></iframe>
       </div>
       <p class="booking-new-tab"><a href="https://app.spectora.com/home-inspectors/my-inspection-company-14688b045b/schedule" target="_blank" rel="noopener">Open booking in a new tab</a></p>
       <p class="booking-new-tab">Pay at Close available: pay your inspection fee at closing, no credit check.</p>
