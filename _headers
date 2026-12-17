@@ -1,0 +1,8 @@
+# Keep the Cloudflare test address (ftgu-website.pages.dev and its preview copies)
+# out of search results. These rules only match pages.dev addresses, so
+# ftguinspections.com is not affected.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
